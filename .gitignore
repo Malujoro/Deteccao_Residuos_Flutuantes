@@ -1,0 +1,8 @@
+*.pt
+*.zip
+*.cache
+train_batch*.jpg
+val_batch*.jpg
+__pycache__/
+.ipynb_checkpoints/
+*.pdf
