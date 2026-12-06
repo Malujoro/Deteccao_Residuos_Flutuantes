@@ -103,14 +103,14 @@ Para execução local, substitua a etapa de montagem do Google Drive (`drive.mou
       <a href="https://github.com/alefCauan">
         <img src="https://avatars.githubusercontent.com/u/149737667?v=4" width="115px;" alt="Alef Cauan"/><br>
         <sub><b>Alef Cauan</b></sub>
-      </a><br>
+      </a><br><br>
       <a href="mailto:alef.rodrigues@ufpi.edu.br"><img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
     </td>
     <td align="center">
       <a href="https://github.com/Malujoro">
         <img src="https://avatars.githubusercontent.com/u/45736178?v=4" width="115px;" alt="Mateus da Rocha"/><br>
         <sub><b>Mateus da Rocha</b></sub>
-      </a><br>
+      </a><br><br>
       <a href="mailto:mateus.sousa@ufpi.edu.br"><img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
     </td>
   </tr>
