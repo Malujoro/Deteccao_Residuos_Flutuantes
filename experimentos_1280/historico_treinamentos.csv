@@ -1,0 +1,5 @@
+Modelo,Pasta,Início,Fim,Minutos,Segundos
+yolov9s.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos_1280/yolov9s/run_20261204_183244,2026-12-04 18:32:44,2026-12-04 22:12:35,219,51
+yolov10n.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos_1280/yolov10n/run_20261204_221236,2026-12-04 22:12:37,2026-12-05 00:52:11,159,34
+yolov8n.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos_1280/yolov8n/run_20261205_005212,2026-12-05 00:52:13,2026-12-05 02:24:53,92,40
+yolov9t.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos_1280/yolov9t/run_20261205_022454,2026-12-05 02:24:54,2026-12-05 06:22:26,237,31

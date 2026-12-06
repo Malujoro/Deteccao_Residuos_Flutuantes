@@ -1,0 +1,13 @@
+Modelo,Pasta,Início,Fim,Minutos,Segundos
+yolov8n.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos/yolov8n/run_20261203_221918,2026-12-03 22:19:19,2026-12-03 23:14:01,54,42
+yolov9t.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos/yolov9t/run_20261203_232613,2026-12-03 23:26:13,2026-12-04 00:24:43,58,29
+yolov10n.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos/yolov10n/run_20261204_002443,2026-12-04 00:24:44,2026-12-04 01:00:42,35,58
+yolo11n.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos/yolo11n/run_20261204_010043,2026-12-04 01:00:44,2026-12-04 01:38:34,37,50
+yolo12n.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos/yolo12n/run_20261204_013835,2026-12-04 01:38:36,2026-12-04 02:36:33,57,57
+yolo26n.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos/yolo26n/run_20261204_023634,2026-12-04 02:36:35,2026-12-04 03:19:13,42,38
+yolov8s.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos/yolov8s/run_20261204_031914,2026-12-04 03:19:14,2026-12-04 04:06:13,46,58
+yolov9s.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos/yolov9s/run_20261204_040614,2026-12-04 04:06:14,2026-12-04 05:12:01,65,47
+yolov10s.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos/yolov10s/run_20261204_051202,2026-12-04 05:12:03,2026-12-04 05:53:23,41,20
+yolo11s.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos/yolo11s/run_20261204_055324,2026-12-04 05:53:24,2026-12-04 06:40:23,46,58
+yolo12s.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos/yolo12s/run_20261204_064023,2026-12-04 06:40:24,2026-12-04 08:02:57,82,32
+yolo26s.pt,/content/drive/MyDrive/Ciência da Computação/01 - Sistema de Visão Computacional/Trabalho Final/experimentos/yolo26s/run_20261204_080258,2026-12-04 08:02:58,2026-12-04 08:59:21,56,22
